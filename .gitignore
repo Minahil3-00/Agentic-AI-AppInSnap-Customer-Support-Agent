@@ -1,0 +1,7 @@
+.env
+serviceAccountKey.json
+qdrant_db/
+__pycache__/
+*.pyc
+.venv312/
+node_modules/
